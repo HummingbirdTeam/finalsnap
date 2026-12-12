@@ -4,21 +4,21 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>FinalSnap Privacy Policy</title>
-    <meta name="description" content="FinalSnap privacy policy: screenshots are processed locally by default, with optional account, support, payment, and analytics data used only for the selected workflow.">
+    <meta name="description" content="Learn what FinalSnap saves in Chrome, how account and payment services use data, and how to turn off usage statistics.">
     <link rel="canonical" href="https://finalsnap.cc/privacy.html">
     <meta property="og:type" content="website">
     <meta property="og:title" content="FinalSnap Privacy Policy">
-    <meta property="og:description" content="FinalSnap processes screenshots locally by default and uses optional data only for the workflow you choose.">
+    <meta property="og:description" content="See what stays in Chrome and what FinalSnap processes for account services, purchases, support and usage statistics.">
     <meta property="og:url" content="https://finalsnap.cc/privacy.html">
-    <meta property="og:image" content="https://finalsnap.cc/assets/finalsnap-marquee.png">
+    <meta property="og:image" content="https://finalsnap.cc/assets/finalsnap-coast-social.png">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="FinalSnap Privacy Policy">
     <meta name="twitter:description" content="Local-first screenshot cleanup with optional account, support, payment, and analytics workflows.">
-    <meta name="twitter:image" content="https://finalsnap.cc/assets/finalsnap-marquee.png">
+    <meta name="twitter:image" content="https://finalsnap.cc/assets/finalsnap-coast-social.png">
     <link rel="icon" href="assets/store-icon-128.png">
-    <link rel="stylesheet" href="assets/site.css?v=20260603-v284-site-audit">
+    <link rel="stylesheet" href="assets/site.css?v=20261212-coast">
   </head>
-  <body>
+  <body class="inner privacy">
     <div class="site-shell">
       <header class="wrap">
         <nav class="site-nav" aria-label="Primary">
@@ -29,8 +29,8 @@
           <div class="nav-links">
             <a href="./">Home</a>
             <a href="pricing.html">Pricing</a>
-            <a href="https://finalsnap.cc/account?from=nav">Account</a>
-            <a class="store-link" href="https://chromewebstore.google.com/detail/finalsnap/fbplgmgpdnogfbifbcmcadhfnnbcifcd" rel="noopener">Add to Chrome</a>
+            <a href="account.html">Account</a>
+            <a class="store-link" href="https://chromewebstore.google.com/detail/finalsnap/fbplgmgpdnogfbifbcmcadhfnnbcifcd" rel="noopener" target="_blank">Add to Chrome</a>
           </div>
         </nav>
       </header>
@@ -39,30 +39,30 @@
         <section class="hero">
           <div class="wrap">
             <p class="eyebrow">Privacy Policy</p>
-            <h1 class="page-title">Local-first screenshot cleanup.</h1>
+            <h1 class="page-title">Where your data goes.</h1>
             <p class="lead">
-              FinalSnap is built for evidence work. Screenshot pixels are
-              processed locally by default. Optional account, support, payment,
-              promotion, and analytics workflows use only the data needed for
-              that workflow.
+              FinalSnap captures, edits and exports screenshots in Chrome.
+              Those steps do not send the image to FinalSnap. The extension can
+              check access online even when you’re signed out. Usage statistics
+              have a separate switch in Options.
             </p>
-            <p class="note">Last updated: May 24, 2026.</p>
+            <p class="note">Last updated December 7, 2026.</p>
           </div>
         </section>
 
-        <section class="section compact">
+        <section class="section compact" id="store-disclosures" aria-label="Chrome Web Store privacy disclosures">
           <div class="wrap summary-grid">
             <article class="summary-card">
-              <strong>No screenshot upload by default.</strong>
-              <p>Capture, Cut Middle, Smart Erase, crop, markup, and export run in the browser unless you choose an optional workflow.</p>
+              <strong>Web history and website content</strong>
+              <p>When you capture a page, local history can include the image, page title, URL and capture time. FinalSnap does not keep a running list of the sites you visit.</p>
             </article>
             <article class="summary-card">
-              <strong>Account data has a job.</strong>
-              <p>Account, license, trial, payment, reward, and support data is used to operate those features.</p>
+              <strong>Personal and payment information</strong>
+              <p>Account and support services may use your email address. A payment provider handles card details. FinalSnap may receive transaction identifiers and subscription status to manage Pro access.</p>
             </article>
             <article class="summary-card">
-              <strong>Analytics avoids page content.</strong>
-              <p>When enabled, analytics is for reliability and adoption signals, not screenshot pixels or browsing history.</p>
+              <strong>Usage statistics</strong>
+              <p>Usage statistics are on by default. They help diagnose capture and export problems. Turn them off in FinalSnap Options. This leaves license checks enabled.</p>
             </article>
           </div>
         </section>
@@ -84,24 +84,33 @@
             <ul>
               <li>Screenshot images captured from pages you choose to capture.</li>
               <li>Edited image data, crop/cut/erase state, export preferences, and screenshot history.</li>
-              <li>Source URL, capture date, and user-supplied source context when you choose to keep it.</li>
+              <li>Page title, source URL and capture time in local history. Check the URL for private details before adding it to a file you share.</li>
               <li>Local settings, trial state, feature-use counters, and license cache used to decide whether Pro features are available.</li>
             </ul>
           </section>
 
           <section>
-            <h2>Optional Account, License, Payment, And Reward Data</h2>
+            <h2>License Checks and Account Data</h2>
             <p>
-              If Pro licensing, trial access, paid features, tester access,
-              beta access, redemption codes, or reward workflows are enabled,
-              FinalSnap may contact a server to verify access and operate the
-              selected workflow.
+              Opening the editor or Options can trigger an automatic license check, even without an
+              account. Starting a trial requires a separate request. To check eligibility and prevent
+              repeat trials, the extension can send an installation ID, extension version, trial times,
+              feature-use counts and a trial token.
+            </p>
+            <p>
+              These checks can also send two hashes. One comes from a random value stored with the
+              installation. The other combines browser and operating system details, language, time zone,
+              processor and memory information. The server can also hash the IP address and browser
+              user agent together. These values can link related trial requests across installations.
+            </p>
+            <p>
+              Account, payment and reward features may also use the following information.
             </p>
             <ul>
-              <li>Installation ID or account ID used for license and abuse-prevention checks.</li>
+              <li>Account ID and session token to verify a sign-in. Account links can contain sign-in details. Keep these links private.</li>
               <li>Email address or login provider identity when you create or sign in to an account.</li>
               <li>Plan, license, trial, reward, and remaining Pro-day status.</li>
-              <li>Payment-provider identifiers, checkout status, subscription status, receipt metadata, and billing-management links when a real payment exists.</li>
+              <li>Payment identifiers, checkout and subscription status, receipt details and billing links. A provider may also supply a card brand, last four digits and expiration date.</li>
               <li>Promotion claim details submitted by you, such as platform, public post URL, requested reward days, account email, and claim notes.</li>
             </ul>
           </section>
@@ -109,34 +118,42 @@
           <section>
             <h2>Optional Product Analytics</h2>
             <p>
-              FinalSnap may collect limited product analytics to understand
-              version adoption, feature reliability, export success, account
-              funnel health, and bug patterns. Analytics, when enabled, does
-              not upload screenshot pixels, webpage content, captured page
-              URLs, continuous browsing history, raw clickstream, mouse
-              movement, or keystrokes.
+              Usage statistics are on by default. They may include a generated installation
+              ID, session ID, event time, extension and browser versions, language,
+              time zone, platform, and events such as a capture failure or an
+              export request. These identifiers can link events from the same
+              installation. We use these events to measure reliability and diagnose
+              problems. An export event alone does not prove the file reached your device.
+            </p>
+            <p>
+              Statistics exclude screenshot pixels and page content. In version 0.3.396, a
+              diagnostic error message can include a web address. With statistics enabled,
+              the uninstall feedback page can receive the installation ID, extension version,
+              language, time zone and platform in its URL.
+            </p>
+            <p>
+              FinalSnap does not collect continuous browsing history, mouse movement, keystrokes
+              or a record of every click for analytics. Hosting services may supply an approximate
+              location such as a country, region or city.
             </p>
           </section>
 
           <section>
             <h2>Support And Feedback</h2>
             <p>
-              If you send a support email, bug report, beta request, tester
-              request, or feedback message, FinalSnap may receive the contact
-              information and diagnostic details you choose to send. You should
-              share screenshot content only when you decide it is needed for
-              support.
+              Reporting an issue opens an email draft. Depending on your version, it may include
+              the page title and URL, error or status text, installation ID, settings, and
+              browser and device details. FinalSnap does not automatically attach a screenshot.
+              Review the draft and remove private details before sending it.
             </p>
           </section>
 
           <section>
             <h2>Payments</h2>
             <p>
-              Payments are handled by third-party payment providers. FinalSnap
-              should receive only the payment status and metadata needed to
-              activate, refresh, manage, or troubleshoot Pro access. Full card
-              numbers or bank details are handled by the payment provider, not
-              by the extension.
+              Payment providers handle full card numbers and bank details. FinalSnap uses
+              payment status and related information to activate, restore, manage or
+              troubleshoot Pro access.
             </p>
           </section>
 
@@ -146,7 +163,7 @@
               <li><code>activeTab</code>, <code>scripting</code>, and related capture permissions are used when you choose to capture a page.</li>
               <li><code>storage</code> and <code>unlimitedStorage</code> are used for local settings, screenshot history, edited image data, export preferences, trial state, and license state.</li>
               <li><code>downloads</code> is used when you export or save a file.</li>
-              <li>Host permissions are used only for pages you choose to capture or interact with through FinalSnap.</li>
+              <li>Chrome may also show access to <code>https://finalsnap.cc/*</code> for FinalSnap services. This is separate from temporary access to the tab you choose to capture.</li>
             </ul>
           </section>
 
@@ -184,8 +201,9 @@
             <h2>User Controls And Deletion</h2>
             <ul>
               <li>Delete local FinalSnap data through Chrome extension storage or browser controls.</li>
-              <li>Avoid optional account, support, payment, promotion, or analytics workflows when you do not want to send related data.</li>
-              <li>Request deletion of account, support, promotion, reward, or license records by emailing <a href="mailto:finalsnapapp@gmail.com">finalsnapapp@gmail.com</a>.</li>
+              <li>In FinalSnap Options, turn off usage statistics and save the change. License checks operate separately.</li>
+              <li>You can skip account registration, support emails, purchases and promotion requests.</li>
+              <li>Request deletion of account, support, promotion, reward, license or analytics records by emailing <a href="mailto:finalsnapapp@gmail.com">finalsnapapp@gmail.com</a>.</li>
             </ul>
           </section>
 

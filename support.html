@@ -10,15 +10,15 @@
     <meta property="og:title" content="FinalSnap Support">
     <meta property="og:description" content="Support for FinalSnap screenshot cleanup, install, account, and Pro access questions.">
     <meta property="og:url" content="https://finalsnap.cc/support.html">
-    <meta property="og:image" content="https://finalsnap.cc/assets/finalsnap-marquee.png">
+    <meta property="og:image" content="https://finalsnap.cc/assets/finalsnap-coast-social.png">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="FinalSnap Support">
     <meta name="twitter:description" content="Get support for FinalSnap.">
-    <meta name="twitter:image" content="https://finalsnap.cc/assets/finalsnap-marquee.png">
+    <meta name="twitter:image" content="https://finalsnap.cc/assets/finalsnap-coast-social.png">
     <link rel="icon" href="assets/store-icon-128.png">
-    <link rel="stylesheet" href="assets/site.css?v=20260603-v284-site-audit">
+    <link rel="stylesheet" href="assets/site.css?v=20261212-coast">
   </head>
-  <body>
+  <body class="inner help">
     <div class="site-shell">
       <header class="wrap">
         <nav class="site-nav" aria-label="Primary">
@@ -29,84 +29,88 @@
           <div class="nav-links">
             <a href="./">Home</a>
             <a href="pricing.html">Pricing</a>
-            <a href="https://finalsnap.cc/account?from=nav">Account</a>
-            <a class="store-link" href="https://chromewebstore.google.com/detail/finalsnap/fbplgmgpdnogfbifbcmcadhfnnbcifcd" rel="noopener">Add to Chrome</a>
+            <a href="account.html">Account</a>
+            <a class="store-link" href="https://chromewebstore.google.com/detail/finalsnap/fbplgmgpdnogfbifbcmcadhfnnbcifcd" rel="noopener" target="_blank">Add to Chrome</a>
           </div>
         </nav>
       </header>
 
       <main>
         <section class="hero">
-          <div class="wrap hero-grid">
-            <div class="hero-copy">
-              <p class="eyebrow">Support</p>
-              <h1 class="page-title">Tell us what blocked the cleanup.</h1>
-              <p class="lead">
-                Use support for install problems, screenshot cleanup bugs,
-                account questions, Pro access, receipts, or Chrome Web Store
-                review issues.
-              </p>
-              <div class="actions">
-                <a class="button primary" href="mailto:finalsnapapp@gmail.com?subject=FinalSnap%20support">Email Support</a>
-                <a class="button" href="https://chromewebstore.google.com/detail/finalsnap/fbplgmgpdnogfbifbcmcadhfnnbcifcd" rel="noopener">Chrome Web Store</a>
-              </div>
-              <p class="note">
-                Support email: <a href="mailto:finalsnapapp@gmail.com">finalsnapapp@gmail.com</a>
-              </p>
-            </div>
-            <div class="media-card">
-              <img src="assets/finalsnap-v284-clip-smart-erase-noise-poster.png" alt="FinalSnap Smart Erase workflow used for support context.">
-              <div class="media-caption">
-                <strong>Useful support context</strong>
-                <span>What page, what action, what went wrong.</span>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <section class="section compact">
           <div class="wrap">
-            <div class="card-grid">
-              <article class="card">
-                <span>Install</span>
-                <h3>Chrome Web Store will not open?</h3>
-                <p>Email support. Do not install random CRX files or mirrored packages.</p>
-              </article>
-              <article class="card">
-                <span>Install</span>
-                <h3>Enhanced Safe Browsing warning?</h3>
-                <p>Use the official FinalSnap Chrome Web Store listing, confirm the name and privacy link, then choose Continue to install if you trust the page.</p>
-              </article>
-              <article class="card">
-                <span>Product bug</span>
-                <h3>Include the action that failed.</h3>
-                <p>Tell us whether it happened during capture, Cut Middle, Smart Erase, export, or account access.</p>
-              </article>
-              <article class="card">
-                <span>Privacy</span>
-                <h3>Send only what you choose.</h3>
-                <p>FinalSnap report flows may prefill diagnostics, but screenshot content should be shared only when you decide it is needed.</p>
-              </article>
-            </div>
+            <p class="eyebrow">FinalSnap support</p>
+            <h1 class="page-title">How can we help?</h1>
+            <p class="lead">Keep the editor open until you’ve saved your work.</p>
           </div>
         </section>
 
-        <section class="wrap">
+        <section class="wrap support-topics" aria-label="Troubleshooting">
+          <nav aria-label="Help topics">
+              <a href="#install">Install</a>
+              <a href="#capture">Capture</a>
+              <a href="#editing">Editing</a>
+              <a href="#export">Export</a>
+              <a href="#history">History</a>
+              <a href="#billing">Account and billing</a>
+              <a href="#contact">Contact support</a>
+          </nav>
+          <div class="answers">
+            <article id="install" tabindex="-1">
+              <span>Install</span>
+              <h2>Can’t find FinalSnap?</h2>
+              <p>Use the <a href="https://chromewebstore.google.com/detail/finalsnap/fbplgmgpdnogfbifbcmcadhfnnbcifcd" target="_blank" rel="noopener">official Chrome Web Store listing</a> in desktop Chrome. After installation, click the puzzle piece in the toolbar and pin FinalSnap.</p>
+              <p>If the store won’t open or Chrome warns you, pause and <a href="mailto:finalsnapapp@gmail.com?subject=FinalSnap%20install%20help">ask for install help</a>. Avoid unofficial downloads.</p>
+            </article>
+            <article id="capture" tabindex="-1">
+              <span>Capture</span>
+              <h2>Nothing happens or a section is missing?</h2>
+              <p>Chrome blocks capture on the store and settings pages. Open the <a href="cases/coast-journal/index.html" target="_blank" rel="noopener">Big Sur sample</a>, let the photo load, then click FinalSnap in the Extensions menu. Keep the tab active until the editor opens.</p>
+              <p>If the page keeps loading, choose <strong>Stop &amp; edit</strong> in the popup to keep a partial capture, or <strong>Cancel</strong> to discard it. Check the last section before sharing.</p>
+            </article>
+            <article id="editing" tabindex="-1">
+              <span>Editing</span>
+              <h2>Which sections should I cut?</h2>
+              <p>To remove a newsletter or invitation, choose <strong>Cut middle</strong> and drag across it. For blank or nearly blank strips, run <strong>Smart Cut</strong> and review each suggestion.</p>
+              <p>If Smart Cut shows <strong>Cut all</strong>, it can remove areas marked for review. Exclude anything you want to keep or cut one band at a time.</p>
+              <p>If your version offers <strong>Cut gaps only</strong> or <strong>Cut safe bands</strong>, that option skips areas marked for review. Check both sides of each join. Choose <strong>Undo</strong> if a cut removed something you need.</p>
+              <p>Missing a cleanup tool? <a href="pricing.html">Compare Free and Pro</a> or <a href="index.html#cleanup-clips">watch the examples</a>.</p>
+            </article>
+            <article id="export" tabindex="-1">
+              <span>Export</span>
+              <h2>Can’t find a saved file?</h2>
+              <p>Check the latest file in Chrome’s Downloads. If the download was interrupted or canceled, check your free disk space and save again from the editor.</p>
+              <p>Open the file and check the last section before closing the editor. On the sample page, look for “The way home”. If PDF fails, save an image as a backup.</p>
+            </article>
+            <article id="history" tabindex="-1">
+              <span>History</span>
+              <h2>Looking for a previous capture?</h2>
+              <p>Use the same device and Chrome profile. Open <strong>History</strong> from the editor. With the editor closed, right-click the pinned FinalSnap icon, choose <strong>Options</strong>, then <strong>History</strong>.</p>
+              <p>To resume a draft, choose <strong>Continue editing</strong> and export the edited copy before you select <strong>Open original</strong>. In version 0.3.396, closing the original can replace the saved draft.</p>
+              <p>If a draft is open in two tabs, export each version you want to keep before closing either tab. Check Chrome’s Downloads for saved copies.</p>
+              <p>History stays on this device. If saving fails, export a copy before closing the editor. Signing in does not back up screenshots. Clearing storage or removing FinalSnap can erase your history.</p>
+            </article>
+            <article id="billing" tabindex="-1">
+              <span>Account &amp; billing</span>
+              <h2>Can’t sign in or use Pro?</h2>
+              <p>Visit <a href="account.html">Account</a> for billing help or <a href="https://auth.finalsnap.cc/account" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer">sign in directly</a> with your checkout email.</p>
+              <p>Trial activation needs an online check. Capture, crop and export still work for free if that check fails.</p>
+              <p>Already paid? Don’t pay again. <a href="mailto:finalsnapapp@gmail.com?subject=FinalSnap%20billing%20help">Email billing support</a> with your checkout email and approximate payment date.</p>
+              <p>Request a receipt or cancellation by email. For cancellations, wait for confirmation and keep the reply.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="wrap" id="contact" tabindex="-1">
           <div class="dark-band">
             <div class="section-heading">
-              <p class="eyebrow">What to include</p>
-              <h2>Small report, faster fix.</h2>
+              <p class="eyebrow">Still stuck?</p>
+              <h2>Tell us what happened.</h2>
+              <p>Include your FinalSnap and Chrome versions, operating system, and what happened at the step that failed. If possible, reproduce the issue on the sample page so your document stays private.</p>
+              <p>Review any prefilled details before sending. Remove private page titles and URLs, passwords, sign-in links, payment details and sensitive screenshots.</p>
             </div>
-            <ul class="bullets">
-              <li>FinalSnap version if you can see it in Chrome extension details.</li>
-              <li>Browser version, operating system, and whether browser zoom was changed.</li>
-              <li>The exact workflow step: capture, Cut Middle, Smart Erase, export, Account, or install.</li>
-              <li>A screenshot or screen recording only if it is safe for you to share.</li>
-              <li>Your account email only for Pro, trial, reward, billing, or receipt questions.</li>
-            </ul>
             <div class="actions">
-              <a class="button primary" href="mailto:finalsnapapp@gmail.com?subject=FinalSnap%20support%20details">Email Details</a>
-              <a class="button" href="https://finalsnap.cc/account?from=support">Open Account</a>
+              <a class="button primary" href="mailto:finalsnapapp@gmail.com?subject=FinalSnap%20support&amp;body=Step%20I%20tried%3A%20%0D%0AExpected%3A%20%0D%0AWhat%20happened%3A%20%0D%0AFinalSnap%20version%3A%20%0D%0AChrome%20version%20and%20OS%3A%20%0D%0AHappens%20on%20the%20sample%20page%3F%20">Email Support</a>
+              <a class="button" href="chrome-extension.html#first-export">First export guide</a>
             </div>
           </div>
         </section>
@@ -114,7 +118,7 @@
 
       <footer class="site-footer">
         <div class="wrap">
-          <p class="fineprint">FinalSnap support is handled by email while the product is still young and fast-moving.</p>
+          <p class="fineprint">Contact <a href="mailto:finalsnapapp@gmail.com">finalsnapapp@gmail.com</a>.</p>
           <div class="footer-links">
             <a href="chrome-extension.html">Install</a>
             <a href="privacy.html">Privacy</a>

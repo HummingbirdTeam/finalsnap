@@ -1,6 +1,6 @@
 # FinalSnap Privacy Policy
 
-Last updated: May 10, 2026
+Last updated: December 7, 2026
 
 FinalSnap is a Chrome extension for capturing full-page screenshots, restructuring screenshots, cleaning visual noise, and exporting images or PDFs. This policy explains what data FinalSnap processes, where that data is handled, and what choices users have.
 
@@ -22,14 +22,17 @@ FinalSnap processes screenshot and editor data locally in the user's Chrome prof
 
 This local data remains in the user's browser profile unless the user deletes it, clears extension data, or uninstalls FinalSnap.
 
-## Optional Data Sent to a License or Promotion Server
+## License Checks and Account Data
 
-If Pro licensing, paid features, beta access, tester access, redemption codes, or promotion-based Pro rewards are enabled, FinalSnap may contact a license or promotion server to verify access. The extension may send:
+Opening the editor or Options can trigger an automatic license check, even without an account. Starting a trial requires a separate request. Turning off usage statistics leaves license checks enabled.
 
-- An installation ID generated for license, trial, tester, and abuse-prevention checks.
+To check eligibility and prevent repeat trials, the extension can send an installation ID, extension version, trial times, feature-use counts and a trial token. It can also send two hashes. One comes from a random value stored with the installation. The other combines browser and operating system details, language, time zone, processor and memory information. The server can also hash the IP address and browser user agent together. These values can link related trial requests across installations.
+
+Account, payment, tester and promotion features may also use the following information.
+
+- Account ID and session token to verify a sign-in. Account links can contain sign-in details. Keep these links private.
 - An optional account/contact email address if the user provides one for license lookup, beta access, tester access, support, Pro code delivery, or promotion reward review.
-- The extension version.
-- Trial status, remaining Pro days, license status, and limited feature-use counters.
+- Remaining Pro days, license status and reward status.
 - Payment or subscription identifiers returned by the payment provider.
 - Promotion claim details submitted by the user, such as the promotion platform, public post URL, requested reward days, account email, and claim notes.
 
@@ -39,38 +42,40 @@ FinalSnap does not upload screenshot image data as part of license or promotion 
 
 ## Optional Product Analytics
 
-If FinalSnap's analytics endpoint is configured and the user keeps anonymous usage statistics enabled, FinalSnap may send low-frequency product events to help understand installation quality, version adoption, and feature reliability. These events may include:
+Usage statistics are on by default. When the analytics service is available, FinalSnap can send product events to measure feature reliability and diagnose problems. These events may include the following information.
 
-- A generated installation ID.
+- A generated installation ID, session ID and event time. These identifiers can link events from the same installation.
 - The extension version.
 - Browser language, time zone, platform, and Chrome version.
-- Key product events such as install, update, capture started, capture succeeded or failed, editor opened, Cut Middle confirmed, Smart Erase confirmed, export completed, upgrade prompt shown, checkout clicked, and uninstall feedback page opened.
+- Key product events such as installation, update, capture success or failure, editor use, Cut Middle or Smart Erase confirmation, export, upgrade prompt, checkout click and uninstall feedback page visit. An export event alone does not prove that the file reached the device.
 - Basic event properties such as output dimensions, number of screenshot tiles, export format, warning codes, or whether a capture was partial.
 
-FinalSnap does not upload screenshot image data, webpage content, captured page URLs, continuous browsing history, keystrokes, mouse movements, or raw clickstream data for analytics.
+Statistics exclude screenshot pixels and page content. In version 0.3.396, diagnostic error messages can include a web address. With statistics enabled, the uninstall feedback page can receive the installation ID, extension version, language, time zone and platform in its URL.
+
+FinalSnap does not collect continuous browsing history, keystrokes, mouse movements or a record of every click for analytics.
 
 Server-side logs may derive coarse region information such as country, region, or city from hosting or CDN headers. FinalSnap does not need to store IP addresses for the analytics summary.
 
-Users can disable anonymous usage statistics in FinalSnap Options.
+To disable usage statistics, turn them off in FinalSnap Options and save the change.
 
 ## Support and Feedback
 
-If a user chooses to send a support, feedback, beta-request, or tester-request email from FinalSnap, the email may be prefilled with diagnostic context such as the extension version, installation ID, page title or URL related to the issue, basic extension settings, browser language, platform, and browser user agent.
+Reporting an issue opens an email draft. Depending on the extension version, it may include the page title and URL, error or status text, installation ID, settings, and browser and device details.
 
-The user can review and edit the email before sending it. FinalSnap does not automatically attach screenshots or upload screenshot image data.
+Review the draft and remove private details before sending it. FinalSnap does not automatically attach screenshots or upload screenshot image data.
 
 ## Payments
 
-Payments, if offered, are processed by Stripe Checkout or another disclosed payment provider. FinalSnap does not collect, process, or store credit card numbers.
+Payment providers handle full card numbers and bank details.
 
-FinalSnap may receive payment or subscription identifiers from the payment provider so that Pro access can be activated, refreshed, cancelled, or restored.
+FinalSnap may receive payment and subscription identifiers, checkout and subscription status, receipt details and billing links so that Pro access can be activated, refreshed, cancelled or restored. A provider may also supply a card brand, last four digits and expiration date.
 
 ## What FinalSnap Does Not Collect
 
 FinalSnap does not intentionally collect:
 
-- Passwords, credentials, security questions, or personal identification numbers.
-- Credit card numbers or full payment card details.
+- Passwords, security answers or personal identification numbers from the websites you capture.
+- Full credit card numbers or full payment card details.
 - Health information as a separate data category.
 - Personal communications such as emails, text messages, or chats as a separate data category.
 - Continuous browsing history or background browsing activity.
@@ -81,7 +86,7 @@ A screenshot may contain whatever visible webpage content the user chooses to ca
 
 ## Chrome Permissions
 
-FinalSnap requests Chrome permissions only to provide its screenshot, editing, export, source display, and local history features.
+FinalSnap uses Chrome permissions for the following features.
 
 - `activeTab`: used only after the user starts a capture, so FinalSnap can access the currently active tab.
 - `scripting`: used to inject the capture helper into the active tab after the user starts a capture, so the page can be measured, scrolled, captured, and restored.
@@ -91,6 +96,8 @@ FinalSnap requests Chrome permissions only to provide its screenshot, editing, e
 - `contextMenus`: used to provide an optional right-click capture command.
 - `favicon`: used to show the captured page's site icon in the optional browser-style source bar and local screenshot context.
 
+Chrome may also show access to `https://finalsnap.cc/*` for FinalSnap services. This is separate from temporary access to the tab you choose to capture.
+
 ## Third-Party Services
 
 FinalSnap may interact with these third-party services only when needed for the described product features:
@@ -98,8 +105,8 @@ FinalSnap may interact with these third-party services only when needed for the 
 - Chrome and Chrome extension APIs for capture, local storage, downloads, and extension UI.
 - A payment provider such as Stripe if the user chooses to purchase paid features.
 - An email provider if the user chooses to send support, feedback, beta, tester, or promotion emails.
-- A license or promotion server if Pro access, redemption codes, tester access, beta access, or promotion rewards are enabled.
-- An analytics endpoint if anonymous usage statistics are enabled.
+- A license server for automatic access checks and a promotion server for reward requests.
+- An analytics endpoint if usage statistics are enabled.
 
 Screenshot image data is not sold, transferred to advertising networks, or uploaded by the extension to FinalSnap servers.
 
@@ -107,7 +114,7 @@ Screenshot image data is not sold, transferred to advertising networks, or uploa
 
 FinalSnap does not load remote JavaScript or remote WebAssembly into the extension. Core screenshot capture, editing, restructuring, and export logic is packaged with the extension.
 
-Communications with remote services, when enabled, are limited to feature access checks, payment/subscription status, promotion reward review, support, or beta/tester workflows described in this policy.
+Communications with remote services, when enabled, are limited to feature access checks, payment/subscription status, promotion reward review, support, product analytics, or beta/tester workflows described in this policy.
 
 ## Data Sharing
 
@@ -128,8 +135,8 @@ Users can control local FinalSnap data by:
 - Deleting local screenshot history in FinalSnap when the feature is available.
 - Clearing Chrome extension data.
 - Removing or uninstalling the extension.
-- Avoiding optional support, beta, tester, license, or promotion submissions.
-- Turning off anonymous usage statistics in FinalSnap Options.
+- Skipping optional account registration, support emails, purchases and promotion requests.
+- Turning off usage statistics in FinalSnap Options and saving the change. License checks operate separately.
 
 Users can request deletion of support, beta, tester, license, promotion, or analytics records associated with an account/contact email address or installation ID by contacting FinalSnap at the address below.
 

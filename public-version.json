@@ -1,20 +1,6 @@
 {
   "app": "FinalSnap",
   "target": "github-pages-fallback",
-  "generated_at": "2026-06-04T00:24:28.290Z",
-  "git": {
-    "commit": "038928c100b39781947050895446d236fc773574",
-    "short_commit": "038928c",
-    "branch": "codex/gcp-mvp-backend",
-    "remote": "https://github.com/HummingbirdTeam/finalsnap-product.git",
-    "dirty": true,
-    "untracked_count": 18352
-  },
-  "versions": {
-    "manifest": "0.3.380",
-    "server": "0.1.0"
-  },
-  "bundle": [
-    "policy-site-cleanup-move-video"
-  ]
+  "site_revision": "2026-12-12-coast-6",
+  "scope": "public-site-only"
 }

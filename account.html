@@ -3,25 +3,36 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="referrer" content="no-referrer">
+    <script>
+      // Older bookmarks may contain account parameters. Keep only the path.
+      if (window.location.search || window.location.hash) {
+        try {
+          window.history.replaceState(null, "", window.location.pathname);
+        } catch {
+          // The fixed sign-in link also works when the browser blocks history changes.
+        }
+      }
+    </script>
     <title>FinalSnap Account</title>
-    <meta name="description" content="FinalSnap account portal for sign in, registration, plan, billing, rewards, and Pro access.">
+    <meta name="description" content="Get help with FinalSnap sign-in, billing, receipts, and Pro access.">
     <link rel="canonical" href="https://finalsnap.cc/account.html">
-    <link rel="icon" href="assets/store-icon-128.png">
-    <link rel="stylesheet" href="assets/site.css">
+    <link rel="icon" href="/assets/store-icon-128.png">
+    <link rel="stylesheet" href="/assets/site.css?v=20261212-coast">
   </head>
-  <body>
+  <body class="inner account">
     <div class="site-shell">
       <header class="wrap">
         <nav class="site-nav" aria-label="Primary">
-          <a class="brand" href="./" aria-label="FinalSnap home">
-            <img src="assets/store-icon-128.png" alt="">
+          <a class="brand" href="/" aria-label="FinalSnap home">
+            <img src="/assets/store-icon-128.png" alt="">
             <span>FinalSnap</span>
           </a>
           <div class="nav-links">
-            <a href="./">Home</a>
-            <a href="pricing.html">Pricing</a>
-            <a href="https://finalsnap.cc/account?from=nav">Account</a>
-            <a class="store-link" href="https://chromewebstore.google.com/detail/finalsnap/fbplgmgpdnogfbifbcmcadhfnnbcifcd" rel="noopener">Add to Chrome</a>
+            <a href="/">Home</a>
+            <a href="/pricing.html">Pricing</a>
+            <span aria-current="page">Account</span>
+            <a class="store-link" href="https://chromewebstore.google.com/detail/finalsnap/fbplgmgpdnogfbifbcmcadhfnnbcifcd" rel="noopener" target="_blank">Add to Chrome</a>
           </div>
         </nav>
       </header>
@@ -30,78 +41,19 @@
         <section class="hero">
           <div class="wrap">
             <div class="dark-band">
-              <p class="eyebrow">Account handoff</p>
-              <h1 class="page-title">Opening FinalSnap Account.</h1>
-              <p class="lead">
-                The account server handles sign in, registration, plan status,
-                billing actions, receipts, rewards, and Pro access.
-              </p>
-              <p class="note" id="accountStatus">Redirecting to the account server...</p>
+              <h1 class="page-title">Your FinalSnap account</h1>
+              <p class="lead" id="accountStatus" role="status">Sign in at auth.finalsnap.cc to check your plan and billing details. Use the email you used at checkout.</p>
+              <p class="note">If sign-in fails or paid access is missing, contact support before paying again. For receipts or cancellations, include your account email and approximate payment date. Keep passwords, sign-in links and card details private.</p>
               <div class="actions">
-                <a class="button primary" href="https://finalsnap.cc/account">Open Account Directly</a>
-                <a class="button" href="support.html">Get Support</a>
+                <a class="button primary" href="https://auth.finalsnap.cc/account" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer">Open sign-in page</a>
+                <a class="button" href="mailto:finalsnapapp@gmail.com?subject=FinalSnap%20account%20help">Email account support</a>
+                <a class="button" href="/support.html#billing">Billing help</a>
               </div>
+              <p class="note">Capture, crop and export are free. To practice, <a href="/cases/coast-journal/index.html" target="_blank" rel="noopener">open the Big Sur article</a> in desktop Chrome.</p>
             </div>
           </div>
         </section>
       </main>
     </div>
-    <script>
-      const DEFAULT_ACCOUNT_SERVER = "https://finalsnap.cc";
-      const params = new URLSearchParams(window.location.search);
-      const accountStatus = document.getElementById("accountStatus");
-
-      function normalizeBaseUrl(value) {
-        try {
-          const url = new URL(String(value || ""));
-          if (!["http:", "https:"].includes(url.protocol)) {
-            return "";
-          }
-          return url.origin;
-        } catch (_error) {
-          return "";
-        }
-      }
-
-      function isLoopbackOrigin(origin) {
-        try {
-          const url = new URL(String(origin || ""));
-          const host = String(url.hostname || "").toLowerCase();
-          return host === "localhost" || host === "127.0.0.1" || host === "::1";
-        } catch (_error) {
-          return false;
-        }
-      }
-
-      function isPublicPageContext() {
-        const host = String(window.location.hostname || "").toLowerCase();
-        return host === "finalsnap.cc"
-          || host === "www.finalsnap.cc"
-          || host === "hummingbirdteam.github.io";
-      }
-
-      function buildAccountUrl() {
-        const requestedBase = normalizeBaseUrl(params.get("server") || DEFAULT_ACCOUNT_SERVER);
-        const base = (isPublicPageContext() && isLoopbackOrigin(requestedBase))
-          ? DEFAULT_ACCOUNT_SERVER
-          : requestedBase;
-        if (!base) return "";
-        const url = new URL("/account", base);
-        for (const key of ["install_id", "installId", "account_id", "accountId", "session_token", "sessionToken", "email", "from", "return_to", "returnTo"]) {
-          const value = params.get(key);
-          if (value) {
-            url.searchParams.set(key, value);
-          }
-        }
-        return url.toString();
-      }
-
-      const accountUrl = buildAccountUrl();
-      if (accountUrl) {
-        window.location.replace(accountUrl);
-      } else if (accountStatus) {
-        accountStatus.textContent = "Account server is not configured.";
-      }
-    </script>
   </body>
 </html>

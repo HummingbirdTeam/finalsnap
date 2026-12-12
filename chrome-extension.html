@@ -4,19 +4,19 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>FinalSnap Chrome Extension | Clean Long Screenshots</title>
-    <meta name="description" content="Install the FinalSnap Chrome extension to cut unwanted middle bands from long screenshots, reconnect the page, erase noise, and export clean evidence.">
+    <meta name="description" content="Capture a full page in Chrome, cut an unwanted section from the middle, and save the reconnected screenshot as a PDF, PNG or JPEG.">
     <link rel="canonical" href="https://finalsnap.cc/chrome-extension.html">
     <meta property="og:type" content="website">
     <meta property="og:title" content="FinalSnap Chrome Extension">
     <meta property="og:description" content="The official FinalSnap install page for Chrome.">
     <meta property="og:url" content="https://finalsnap.cc/chrome-extension.html">
-    <meta property="og:image" content="https://finalsnap.cc/assets/finalsnap-marquee.png">
+    <meta property="og:image" content="https://finalsnap.cc/assets/finalsnap-coast-social.png">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="FinalSnap Chrome Extension">
     <meta name="twitter:description" content="Clean long web screenshots in Chrome.">
-    <meta name="twitter:image" content="https://finalsnap.cc/assets/finalsnap-marquee.png">
+    <meta name="twitter:image" content="https://finalsnap.cc/assets/finalsnap-coast-social.png">
     <link rel="icon" href="assets/store-icon-128.png">
-    <link rel="stylesheet" href="assets/site.css?v=20260603-v284-site-audit">
+    <link rel="stylesheet" href="assets/site.css?v=20261212-coast">
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -24,11 +24,11 @@
         "name": "FinalSnap Chrome Extension",
         "url": "https://finalsnap.cc/chrome-extension.html",
         "description": "Official install page for FinalSnap, a Chrome extension for cleaning long web screenshots.",
-        "primaryImageOfPage": "https://finalsnap.cc/assets/finalsnap-marquee.png"
+        "primaryImageOfPage": "https://finalsnap.cc/assets/finalsnap-coast-social.png"
       }
     </script>
   </head>
-  <body>
+  <body class="inner install">
     <div class="site-shell">
       <header class="wrap">
         <nav class="site-nav" aria-label="Primary">
@@ -39,8 +39,8 @@
           <div class="nav-links">
             <a href="./">Home</a>
             <a href="pricing.html">Pricing</a>
-            <a href="https://finalsnap.cc/account?from=nav">Account</a>
-            <a class="store-link" href="https://chromewebstore.google.com/detail/finalsnap/fbplgmgpdnogfbifbcmcadhfnnbcifcd" rel="noopener">Add to Chrome</a>
+            <a href="account.html">Account</a>
+            <a class="store-link" href="https://chromewebstore.google.com/detail/finalsnap/fbplgmgpdnogfbifbcmcadhfnnbcifcd" rel="noopener" target="_blank">Add to Chrome</a>
           </div>
         </nav>
       </header>
@@ -49,87 +49,61 @@
         <section class="hero">
           <div class="wrap hero-grid">
             <div class="hero-copy">
-              <p class="eyebrow">Official install page</p>
-              <h1 class="page-title">Install the Chrome path.</h1>
+              <p class="eyebrow">Chrome extension</p>
+              <h1 class="page-title">Install FinalSnap.</h1>
               <p class="lead">
-                FinalSnap starts in Chrome, captures the page, then gives you a
-                focused cleanup bench for Cut Middle, reconnect, erase, and export.
+                Save a full web page as a PDF, PNG or JPEG in desktop Chrome.
               </p>
               <div class="actions">
-                <a class="button primary" href="https://chromewebstore.google.com/detail/finalsnap/fbplgmgpdnogfbifbcmcadhfnnbcifcd" rel="noopener">Add FinalSnap to Chrome</a>
-                <a class="button" href="mailto:finalsnapapp@gmail.com?subject=FinalSnap%20install%20help">Email Install Help</a>
+                <a class="button primary" href="https://chromewebstore.google.com/detail/finalsnap/fbplgmgpdnogfbifbcmcadhfnnbcifcd" rel="noopener" target="_blank">Add to Chrome</a>
+                <a class="button" href="cases/coast-journal/index.html" target="_blank" rel="noopener">Open sample page</a>
               </div>
-              <p class="note">
-                Chrome Web Store is the official install source. If it does not
-                open in your region, email support instead of downloading an
-                unverified package.
-              </p>
-              <p class="note">
-                If Chrome shows "Proceed with caution" for Enhanced Safe
-                Browsing, verify you are on the official Chrome Web Store page
-                for FinalSnap, then choose Continue to install. This warning can
-                appear while a young publisher is still building Chrome Web
-                Store trust history.
-              </p>
+              <p class="note">Capture, crop and export are free. Cut Middle and Smart Erase are <a href="pricing.html">Pro features</a>.</p>
+              <p class="note">Edit locally in Chrome. <a href="privacy.html#store-disclosures">Privacy and permissions</a></p>
+              <p class="note">Store unavailable? <a href="support.html#install">Get installation help</a>.</p>
             </div>
             <div class="media-card">
-              <img src="assets/finalsnap-v284-final-editor.png" alt="FinalSnap editor showing the cleaned CaseRoom record ready for export.">
+              <video controls muted playsinline preload="none" width="1280" height="800" poster="assets/finalsnap-coast-social.png" aria-label="Preview of Cut Middle on the Big Sur sample" aria-describedby="cut-caption">
+                <source src="assets/finalsnap-cut-middle.mp4" type="video/mp4">
+                <a href="assets/finalsnap-cut-middle.mp4">Watch the Cut Middle demo</a>
+              </video>
               <div class="media-caption">
-                <strong>Official extension flow</strong>
-                <span>Capture in Chrome. Clean in FinalSnap. Export the evidence.</span>
+                <strong>Cut Middle · Pro · 9 sec</strong>
+                <span id="cut-caption">See the article rejoin after one cut. Blackout and pixel controls are preview features.</span>
               </div>
             </div>
           </div>
         </section>
 
-        <section class="section compact">
+        <section class="section compact" id="first-export">
           <div class="wrap">
             <div class="section-heading">
-              <p class="eyebrow">Install trust</p>
-              <h2>Install only from the official store page.</h2>
+              <p class="eyebrow">After installation</p>
+              <h2>Save your first screenshot.</h2>
+              <p>Install from the store in the new tab, then return here to try the sample. No account needed.</p>
             </div>
             <div class="card-grid">
               <article class="card">
-                <span>Source</span>
-                <h3>Use Chrome Web Store.</h3>
-                <p>Install from FinalSnap's official listing, not a mirrored CRX, ZIP, or re-uploaded package.</p>
+                <span>01 · Capture</span>
+                <h3>Start on a regular web page.</h3>
+                <p>Open the <a href="cases/coast-journal/index.html" target="_blank" rel="noopener">Big Sur article</a>. In Chrome’s Extensions menu (the puzzle piece), click FinalSnap. Capture starts automatically. Keep the article tab active until the editor opens.</p>
               </article>
               <article class="card">
-                <span>Warning</span>
-                <h3>Enhanced Safe Browsing may ask.</h3>
-                <p>Chrome may show a caution dialog for newer publishers. Review the listing and continue only if the page, name, and privacy link match FinalSnap.</p>
+                <span>02 · Review</span>
+                <h3>Check the page from top to bottom.</h3>
+                <p>Look for “A weekend in Big Sur” at the top and “The way home” near the bottom. If a warning appears, check where the capture ends.</p>
               </article>
               <article class="card">
-                <span>Privacy</span>
-                <h3>Local-first screenshot cleanup.</h3>
-                <p>Screenshot pixels are processed in the extension. Do not send sensitive screenshots to support unless you choose to share them.</p>
+                <span>03 · Export</span>
+                <h3>Open the saved file.</h3>
+                <p>Choose <strong>Save PDF</strong> or <strong>Save image</strong>. Open the file from Chrome’s Downloads and check the last paragraph.</p>
               </article>
             </div>
-          </div>
-        </section>
-
-        <section class="section compact">
-          <div class="wrap">
-            <div class="section-heading">
-              <p class="eyebrow">What it does after capture</p>
-              <h2>More useful than another screenshot button.</h2>
-            </div>
-            <div class="card-grid">
-              <article class="card">
-                <span>Cut</span>
-                <h3>Remove middle bands.</h3>
-                <p>Delete irrelevant horizontal bands from long captures without rebuilding the image manually.</p>
-              </article>
-              <article class="card">
-                <span>Reconnect</span>
-                <h3>Close the page cleanly.</h3>
-                <p>The content below the cut moves upward so the remaining evidence reads as one record.</p>
-              </article>
-              <article class="card">
-                <span>Export</span>
-                <h3>Save image or PDF.</h3>
-                <p>Finish the record as a clean screenshot or PDF instead of opening another editor.</p>
-              </article>
+            <p class="note practice-tip"><strong>Optional with Pro or an active trial</strong> · Choose <strong>Cut middle</strong>, drag from the top of the peach newsletter to its bottom and confirm the cut. Check that “Along the coast” now sits below the photo. Use <strong>Undo</strong> to restore the banner.</p>
+            <div class="actions">
+              <a class="button primary" href="cases/coast-journal/index.html" target="_blank" rel="noopener">Open Big Sur article</a>
+              <a class="button" href="support.html#capture">Capture help</a>
+              <a href="support.html#history">Reopen a saved capture</a>
             </div>
           </div>
         </section>
@@ -137,23 +111,19 @@
         <section class="section">
           <div class="wrap split reverse">
             <div class="media-card">
-              <img src="assets/finalsnap-v284-clip-cut-middle-reconnect-poster.png" alt="FinalSnap Cut Middle reconnect workflow on the CaseRoom test page.">
+              <img loading="lazy" width="1710" height="1072" src="assets/finalsnap-v284-final-editor.png" alt="The shortened CaseRoom screenshot in the FinalSnap editor.">
             </div>
             <div class="split-copy">
-              <p class="eyebrow">Install decision</p>
-              <h2>Use it when a capture is too long to submit.</h2>
-              <p>
-                FinalSnap is built for immigration, legal, compliance, research,
-                reporting, and documentation workflows where the screenshot needs
-                to become clean evidence.
-              </p>
+              <p class="eyebrow">Before sharing</p>
+              <h2>Keep the original. Share a shorter copy.</h2>
+              <p>Save the full capture first, then export your edits as a separate file.</p>
               <ul class="bullets">
-                <li>Keep source context when useful.</li>
-                <li>Undo and manual controls remain part of the workflow.</li>
-                <li>Screenshot pixels are processed locally by default.</li>
+                <li>Check that dates, amounts and surrounding text still make sense.</li>
+                <li>Review the source URL for private details before including it.</li>
+                <li>Label the edited copy and tell the reader what you removed.</li>
               </ul>
               <div class="actions">
-                <a class="button primary" href="https://chromewebstore.google.com/detail/finalsnap/fbplgmgpdnogfbifbcmcadhfnnbcifcd" rel="noopener">Add to Chrome</a>
+                <a class="button primary" href="https://chromewebstore.google.com/detail/finalsnap/fbplgmgpdnogfbifbcmcadhfnnbcifcd" rel="noopener" target="_blank">Add to Chrome</a>
                 <a class="button" href="privacy.html">Privacy Policy</a>
               </div>
             </div>
@@ -163,7 +133,7 @@
 
       <footer class="site-footer">
         <div class="wrap">
-          <p class="fineprint">This page exists for official installs, brand search, and regional Chrome Web Store fallback support.</p>
+          <p class="fineprint">Install FinalSnap only from the Chrome Web Store.</p>
           <div class="footer-links">
             <a href="./">Home</a>
             <a href="support.html">Support</a>
