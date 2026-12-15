@@ -16,7 +16,7 @@
     <meta name="twitter:description" content="Try removing a banner from a screenshot, then inspect the sample PDF or PNG.">
     <meta name="twitter:image" content="https://finalsnap.cc/assets/finalsnap-coast-social.png">
     <link rel="icon" href="assets/store-icon-128.png">
-    <link rel="stylesheet" href="assets/site.css?v=20261212-coast">
+    <link rel="stylesheet" href="assets/site.css?v=20261215-coast8">
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -59,14 +59,19 @@
             <div class="hero-copy">
               <p class="eyebrow">Full-page screenshots for Chrome</p>
               <h1 class="display">Cut out<br><em>the middle.</em></h1>
-              <p class="lead">Remove a banner from a long screenshot. Save the rest as one continuous image or PDF.</p>
+              <p class="lead">Capture a full page. Remove a banner or signup box and save the page as a seamless PNG or PDF.</p>
               <div class="actions">
                 <a class="button primary" href="https://chromewebstore.google.com/detail/finalsnap/fbplgmgpdnogfbifbcmcadhfnnbcifcd?utm_source=finalsnap.cc&amp;utm_medium=website&amp;utm_campaign=internal_button&amp;utm_content=home_hero" rel="noopener" target="_blank">Add to Chrome</a>
                 <a class="button" href="cases/coast-journal/index.html" target="_blank" rel="noopener">Open sample page</a>
               </div>
-              <p class="note">Free capture and export in desktop Chrome. <a href="pricing.html">Cut Middle is in Pro.</a></p>
+              <p class="note">Capture and export for free. <a href="pricing.html">Cut Middle is in Pro.</a></p>
+              <p class="returning">Already installed? <a href="#first-capture">First capture</a> or <a href="https://auth.finalsnap.cc/account" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer">Sign in</a></p>
             </div>
             <figure class="cut-example" id="cutExample">
+              <figcaption>
+                <span id="cutStatus" role="status">Interactive preview</span>
+                <button type="button" hidden id="cutToggle" aria-controls="samplePaper">Remove banner</button>
+              </figcaption>
               <div class="sample-space">
                 <div class="sample-paper" id="samplePaper" role="img" aria-label="A travel article with a newsletter banner between the photo and the next paragraph.">
                   <div class="sample-top"><img src="assets/coast-sample.webp" width="968" height="1068" fetchpriority="high" alt=""></div>
@@ -83,10 +88,6 @@
                   </svg>
                 </div>
               </div>
-              <figcaption>
-                <span id="cutStatus" role="status">Interactive preview</span>
-                <button type="button" hidden id="cutToggle" aria-controls="samplePaper">Remove banner</button>
-              </figcaption>
               <div class="sample-files">
                 <span>Edited sample</span>
                 <a href="assets/editorial-cut.pdf" target="_blank" rel="noopener" aria-label="Open the sample PDF in a new tab">View PDF</a>

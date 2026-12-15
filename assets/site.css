@@ -1103,17 +1103,21 @@ a {
 
 /* Interactive sample. A single image supplies all three slices. */
 body.home { background: #fafaf6; color: #0b3230; }
-.home .site-nav { min-height: 80px; }
+.home .site-nav { min-height: 72px; }
 .home .brand { font-family: "Avenir Next", system-ui, sans-serif; color: #0b3230; }
 .home .nav-links { gap: clamp(14px, 2.3vw, 32px); }
-.home .nav-links .store-link { color: #0b675e; }
+.home .nav-links .store-link { color: #0b6157; padding-inline: 16px; border: 1px solid #93bcb1; border-radius: 10px; }
+.home .nav-links .store-link:hover { background: #e3f1eb; }
+.home :is(a, button):focus-visible { outline: 3px solid #03665d; outline-offset: 4px; }
+.cut-hero .returning { margin: 18px 0 0; color: #405856; font-size: 14px; }
+.returning a { font-weight: 650; color: #0b6055; text-underline-offset: 3px; }
 .cut-hero { padding: clamp(28px,4vw,64px) 0 clamp(48px,6.5vw,100px); }
-.cut-hero .hero-grid { grid-template-columns: minmax(0, .96fr) minmax(0, 1.04fr); gap: 5%; }
+.cut-hero .hero-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 46%); gap: 5%; max-width: 1140px; }
 .cut-hero .hero-copy { max-width: 555px; }
 .cut-hero .eyebrow { font-size: clamp(11px, 1.02vw, 13px); letter-spacing: .115em; margin-bottom: 24px; }
 .cut-hero .display {
-  font: 750 clamp(56px, 7.55vw, 102px)/.98 "Avenir Next", "Helvetica Neue", Arial, sans-serif;
-  letter-spacing: -.066em;
+  font: 700 clamp(56px, 7.45vw, 100px)/1 "Helvetica Neue", Arial, sans-serif;
+  letter-spacing: -.055em;
   color: #0a3332;
 }
 .cut-hero em { font: italic 1.03em/1.08 Georgia, serif; letter-spacing: -.065em; color: #106c62; white-space: nowrap; }
@@ -1151,7 +1155,10 @@ body.home { background: #fafaf6; color: #0b3230; }
 .cut-example.is-cut .cut-guides { opacity: 0; pointer-events: none; }
 .cut-guides:hover { background: #d3412412; }
 .cut-example noscript img { width: 100%; height: auto; }
-.cut-example figcaption { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: space-between; margin-top: 22px; font-size: 14px; font-weight: 600; }
+.cut-example figcaption { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: space-between; margin: 0 0 16px; font-size: 14px; font-weight: 600; }
+#cutStatus::before { content: ""; display: inline-block; vertical-align: .1em; width: 7px; height: 7px; margin-right: 8px; border-radius: 50%; background: #bc3e28; }
+.is-cut #cutStatus::before { background: #087768; }
+#cutToggle { min-width: 10.8em; }
 .cut-example button {
   font: inherit; font-weight: 700; padding: 12px 18px; min-height: 44px; border: 0; border-radius: 10px;
   color: white; background: #103e39; cursor: pointer;
@@ -1177,7 +1184,7 @@ body.home { background: #fafaf6; color: #0b3230; }
   .cut-hero .eyebrow { margin-bottom: 15px; }
   .cut-hero .button { width: auto; flex: 1 1 auto; min-height: 46px; padding: 0 12px; font-size: 14px; }
   .cut-example { border-radius: 18px; padding: 22px 7% 18px; }
-  .cut-example figcaption { margin-top: 17px; font-size: 13px; justify-content: space-around; }
+  .cut-example figcaption { font-size: 13px; }
   .cut-hero .note { margin-top: 12px; font-size: 13px; }
 }
 @media (max-width: 520px) {
@@ -1185,8 +1192,14 @@ body.home { background: #fafaf6; color: #0b3230; }
   :is(.home,.inner) .brand { font-size: 18px; gap: 7px; }
   :is(.home,.inner) .brand img { width: 28px; height: 28px; }
   :is(.home,.inner) .nav-links :is(a,span) { font-size: 13px; }
-  .cut-example figcaption { flex-direction: column; gap: 10px; }
-  .cut-example button { width: 100%; }
+  .cut-example figcaption { font-size: 12px; gap: 4px; }
+  .cut-example button { padding-inline: 8px; }
+  .cut-hero .returning { margin-top: 12px; font-size: 13px; }
+}
+@media (max-width: 365px) {
+  .cut-example figcaption { justify-content: center; }
+  #cutStatus::before { display: none; }
+  #cutToggle { min-width: 9.5em; }
 }
 @media (prefers-reduced-motion: reduce) {
   .cut-hero .sample-band, .cut-guides { transition: none; }
@@ -1216,8 +1229,7 @@ body.home { background: #fafaf6; color: #0b3230; }
 }
 .sample-files a { padding: 8px 0; }
 .home .cut-hero { padding-block: clamp(20px, 2.6vw, 38px) clamp(36px, 4.8vw, 74px); }
-.home .cut-example { padding-top: clamp(20px, 2.5vw, 36px); padding-bottom: 14px; }
-.home .cut-example figcaption { margin-top: 18px; }
+.home .cut-example { padding-top: 18px; padding-bottom: 14px; }
 .home .practice-intro, .home .practice-steps, .archive-copy { display: grid; gap: clamp(20px, 3vw, 46px); }
 .practice-intro { grid-template-columns: minmax(0,1fr) auto; align-items: end; }
 .home .section h2 { color: #0a3332; margin: 0; font: 730 clamp(31px, 3.6vw, 50px)/1.08 "Avenir Next", "Helvetica Neue", Arial, sans-serif; letter-spacing: -.05em; }
@@ -1251,7 +1263,7 @@ body.home { background: #fafaf6; color: #0b3230; }
   .home .sample-files { justify-content: center; font-size: 13px; gap: 0 12px; }
   .home .sample-files span { margin-inline-end: 0; }
   .home .sample-files a { padding-block: 12px; }
-  .home .cut-example figcaption { margin-top: 14px; }
+  .home .cut-example figcaption { margin-bottom: 12px; }
   .home .nav-links { gap: 10px; }
 }
 
