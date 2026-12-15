@@ -1,6 +1,6 @@
 # FinalSnap Privacy Policy
 
-Last updated: December 7, 2026
+Last updated: December 15, 2026
 
 FinalSnap is a Chrome extension for capturing full-page screenshots, restructuring screenshots, cleaning visual noise, and exporting images or PDFs. This policy explains what data FinalSnap processes, where that data is handled, and what choices users have.
 
@@ -96,7 +96,7 @@ FinalSnap uses Chrome permissions for the following features.
 - `contextMenus`: used to provide an optional right-click capture command.
 - `favicon`: used to show the captured page's site icon in the optional browser-style source bar and local screenshot context.
 
-Chrome may also show access to `https://finalsnap.cc/*` for FinalSnap services. This is separate from temporary access to the tab you choose to capture.
+Depending on the installed version, Chrome may show access to `https://finalsnap.cc/*` or `https://auth.finalsnap.cc/*` for FinalSnap services such as sign-in and license checks. This is separate from temporary access to the tab you choose to capture.
 
 ## Third-Party Services
 
